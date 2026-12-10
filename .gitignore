@@ -56,8 +56,4 @@ results/
 runs/
 *.log
 
-data/
-kaggle_boiler/temp/
-temp.py
-temp/
 deprecated/
