@@ -13,7 +13,7 @@ class FlocAlgo:
     def observe_floc(self, img: np.ndarray) -> Tuple[float, float, float]:
         """算法计算得出沉降性能衡量参数指标，用作污水处理操作中加药量判断的依据。
         Args:
-            img: np.ndarray - 污水处理管道中的RGB图像 (H,W,3) dtype uint8
+            img: np.ndarray - 污水的RGB图像 (H,W,3) dtype uint8
         Returns:
             S_avg: 絮体面积均值
             mu: 图像上下层絮体连通区域数量比值
